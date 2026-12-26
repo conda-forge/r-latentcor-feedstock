@@ -3,7 +3,7 @@
 
 package:
   name: r-latentcor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ada13b9e43f2fd9ac8eab925f33b724c58b8354168b600c512fede1a2ded045f
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
